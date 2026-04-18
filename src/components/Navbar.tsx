@@ -57,13 +57,13 @@ export default function Navbar() {
 
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="tel:+919999999999"
+              href="tel:8210304361"
               className={`flex items-center gap-1.5 text-sm font-medium transition-colors ${
                 scrolled ? 'text-slate-700 hover:text-cyan-600' : 'text-white/90 hover:text-white'
               }`}
             >
               <Phone className="w-4 h-4" />
-              +91 99999 99999
+              +91 82103 04261
             </a>
             <button
               onClick={() => handleNavClick('#schedule')}

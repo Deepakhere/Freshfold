@@ -120,7 +120,7 @@ function buildCustomerEmail(booking: Booking): string {
             </div>
 
             <p style="margin:0;color:#64748b;font-size:13px;line-height:1.6;">
-              Questions? Call us at <a href="tel:+919999999999" style="color:#0891b2;font-weight:600;">+91 99999 99999</a>
+              Questions? Call us at <a href="tel:8210304361" style="color:#0891b2;font-weight:600;">+91 82103 04261</a>
               or reply to this email. We're happy to help!
             </p>
           </td>
