@@ -63,7 +63,7 @@ export default function Navbar() {
               }`}
             >
               <Phone className="w-4 h-4" />
-              +91 82103 04261
+              +91 82103 04361
             </a>
             <button
               onClick={() => handleNavClick('#schedule')}

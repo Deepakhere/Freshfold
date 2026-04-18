@@ -250,7 +250,7 @@ export default function ScheduleForm() {
             <p className="text-slate-400 text-sm mb-6">
               Our team will arrive at your doorstep during the selected time slot.
               <br />
-              For queries, call <a href="tel:8210304361" className="text-cyan-600 font-medium">+91 82103 04261</a>.
+              For queries, call <a href="tel:8210304361" className="text-cyan-600 font-medium">+91 82103 04361</a>.
             </p>
             <button
               onClick={() => {
