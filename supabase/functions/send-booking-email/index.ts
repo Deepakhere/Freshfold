@@ -235,7 +235,7 @@ Deno.serve(async (req: Request) => {
   try {
     const { booking }: { booking: Booking } = await req.json();
 
-    const resendApiKey = "re_8V2nJ7g8_PZ7qmUFQWuLC2d35bxJS9VA5";
+    const resendApiKey = Deno.env.get("RESEND_API_KEY");
 
     const fromEmail = "onboarding@resend.dev";
     const adminEmail = "deepakhere24@gmail.com";

@@ -430,7 +430,10 @@ export default function ScheduleForm() {
                             : 'border-slate-100 bg-slate-50 hover:border-slate-200'
                         }`}
                       >
-                        <span className="text-sm font-medium text-slate-700">{item}</span>
+                        <div className="flex flex-col">
+                          <span className="text-sm font-medium text-slate-700">{item}</span>
+                          <span className="text-xs text-cyan-600 font-semibold">₹{itemPrices[item] || 60} / piece</span>
+                        </div>
                         <Counter
                           value={clothesCounts[item] || 0}
                           onChange={(v) => setClothesCounts({ ...clothesCounts, [item]: v })}
@@ -452,7 +455,10 @@ export default function ScheduleForm() {
                             : 'border-slate-100 bg-slate-50 hover:border-slate-200'
                         }`}
                       >
-                        <span className="text-sm font-medium text-slate-700">{item}</span>
+                        <div className="flex flex-col">
+                          <span className="text-sm font-medium text-slate-700">{item}</span>
+                          <span className="text-xs text-amber-600 font-semibold">₹{itemPrices[item] || 100} / piece</span>
+                        </div>
                         <Counter
                           value={accessoryCounts[item] || 0}
                           onChange={(v) => setAccessoryCounts({ ...accessoryCounts, [item]: v })}
