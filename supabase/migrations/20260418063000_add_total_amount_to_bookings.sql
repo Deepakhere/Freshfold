@@ -1,0 +1,1 @@
+ALTER TABLE bookings ADD COLUMN total_amount integer DEFAULT 0;
